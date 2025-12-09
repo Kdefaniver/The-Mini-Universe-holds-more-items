@@ -1,0 +1,12 @@
+{
+	"Name":"MiniUniverse",
+	"DisplayName":"小乾坤界收纳更多物品 |The Mini Universe holds more items",
+	"GameVersion":1.2,
+	"Version":1.0,
+	"Desc":"[作者]\r\n    Kdefanuver\r\n[简介]\r\n小乾坤界新增可收纳物品。 | Additional items now available for storage in the Mini Universe",
+	"Author":"Kdefaniver",
+	"UIPackage":"UI/Sample",
+	"Tags":["Elixir","Item","Function","Usability","ExcludeRealmsHeaven"],
+	"IncreasedDesc":"",
+	"Dependencies":null
+}
